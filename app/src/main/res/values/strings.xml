@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lịch Âm</string>
+    <string name="widget_name">Lịch Âm 5 ngày</string>
+    <string name="widget_desc">Hôm nay và 4 ngày tới, có ngày âm lịch</string>
+</resources>
